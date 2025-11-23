@@ -1,0 +1,38 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+select,
+input {
+    padding: 5px;
+    width: 200px;
+    margin-top: 5px;
+}
+
+button {
+    padding: 8px 15px;
+    cursor: pointer;
+    margin-top: 8px;
+}
+
+/* Latest result card (highlighted) */
+#output {
+    margin-top: 15px;
+    font-size: 18px;
+    font-weight: 600;
+    border: 1px solid #f0b400;
+    background-color: #fff8dc;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+/* History items (simple cards) */
+.history-item {
+    margin-top: 8px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    background-color: #f7f7f7;
+    padding: 8px;
+    border-radius: 6px;
+}

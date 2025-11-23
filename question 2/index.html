@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Area Calculator - Menu Driven Program</title>
+    <!-- Link CSS -->
+    <link rel="stylesheet" href="./CSS/style.css">
+</head>
+
+<body>
+
+    <h2>Menu Driven Area Calculator</h2>
+
+    <!-- Shape Selection -->
+    <label>Select Shape:</label>
+    <select id="shapeSelect">
+        <option value="">-- Select --</option>
+        <option value="circle">Circle</option>
+        <option value="square">Square</option>
+        <option value="rectangle">Rectangle</option>
+    </select>
+
+    <br><br>
+
+    <!-- Dynamic Input Fields -->
+    <div id="inputsArea"></div>
+
+    <br>
+
+    <button onclick="calculateArea()">Calculate Area</button>
+
+    <hr>
+
+    <!-- Latest Output (highlighted card) -->
+    <h3>Latest Result</h3>
+    <div id="output"></div>
+    <button id="clearOutputBtn" type="button">Clear Output</button>
+
+    <hr>
+
+    <!-- Simple History -->
+    <h3>History</h3>
+    <div id="history"></div>
+
+    <script src="./JS/main.js"></script>
+</body>
+
+</html>

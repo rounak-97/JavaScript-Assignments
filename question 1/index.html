@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Electricity Bill Calculator</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+
+    <h3>Electricity Bill Calculator</h3>
+
+    <form id="billForm">
+        <!-- Customer ID -->
+        <label>Customer ID:</label>
+        <input type="text" id="customerId" name="customerId" required>
+        <br><br>
+
+        <!-- Customer Name - Full name -->
+        <label>Full Name:</label>
+        <input type="text" id="fullName" name="fullName" required placeholder="Full Name">
+        <br><br>
+
+        <!-- Number of Units Consumed -->
+        <label>Number of Units Consumed:</label>
+        <input type="number" id="units" name="unitsConsumed" required placeholder="Units Consumed">
+        <br><br>
+
+        <button type="submit">Calculate Bill</button>
+    </form>
+
+    <hr>
+
+    <!-- Latest Bill Output -->
+    <h3>Latest Bill Output</h3>
+    <div id="output"></div>
+
+    <hr>
+
+    <h3>Bill History</h3>
+    <button id="clearHistoryBtn" type="button">Clear History</button>
+    <div id="history"></div>
+
+    <script src="./js/script.js"></script>
+</body>
+
+</html>
